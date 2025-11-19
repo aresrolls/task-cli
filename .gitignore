@@ -1,0 +1,15 @@
+# Binaries for current project
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+
+# Test binary
+*_test
+
+# Endpoints
+.DS_Store
+
+# Package files
+.vscode/
